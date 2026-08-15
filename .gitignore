@@ -1,0 +1,5 @@
+data_prep/data.jsonl
+*.jsonl
+models/
+.venv/
+__pycache__/
