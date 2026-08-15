@@ -19,7 +19,7 @@ Due to GitHub file size limitations, datasets and complete model weights are hos
 ## 📁 Repository Structure
 
 ```text
-GPT2/
+dzongkha-gpt2/
 ├── configs/               # Pre-configured model settings (tiny, small, medium, large, xl)
 ├── data_prep/             # Analytics & preprocessing notebooks
 ├── logs/                  # Training metrics & evaluation CSVs
