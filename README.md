@@ -1,6 +1,9 @@
 # Dzongkha GPT-2: Dzongkha Next Word Prediction
 
-This repository contains the training code, model configurations, tokenization pipeline, and benchmark logs for training GPT-2 language models tailored specifically for **Dzongkha** (`dz`). The suite spans configurations from `tiny` to `xl`, trained on a dedicated Dzongkha text corpus using custom tokenization.
+This repository contains the training code, model configurations, tokenization pipeline, and benchmark logs for training GPT-2 language models tailored specifically for **Dzongkha** (`dz`) Next Word/Phrase Prediction. The suite spans configurations from `tiny` to `xl`, trained on a dedicated Dzongkha text corpus using custom tokenization.
+
+<img width="800" height="437" alt="gpt2DzoNext" src="https://github.com/user-attachments/assets/6010c5a0-b827-4d10-9f50-59fb18d73522" />
+
 
 ---
 
